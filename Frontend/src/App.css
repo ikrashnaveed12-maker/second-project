@@ -1,0 +1,11 @@
+#name{
+    /* horizontal vertical blur color */
+    text-shadow: 4px 4px 4px blue;
+}
+#managing{
+    text-shadow: 3px 3px 5px lightseagreen;
+}
+#designation{
+    text-shadow: 3px 3px 5px blue;
+}
+
